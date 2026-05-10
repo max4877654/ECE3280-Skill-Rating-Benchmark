@@ -3,6 +3,15 @@
 **ECE3280: Networks — Technology, Economics and Society**  
 School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen
 
+## Team Members
+
+| Name | Role |
+|------|------|
+| Fu Yile | Scenario design & tuning & visualization |
+| Xu Haimin(Leader) | Team Lead, Distribution modeling & metric design |
+| Yan Zheng | Coordination & report & integration |
+| Zhao Wenbo | Benchmark framework & MMR variants |
+
 ---
 
 ## 1. Project Overview
