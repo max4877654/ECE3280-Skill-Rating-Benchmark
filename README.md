@@ -7,10 +7,10 @@ School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen
 
 | Name | Role |
 |------|------|
-| Fu Yile | Scenario design & tuning & visualization |
-| Xu Haimin(Leader) | Team Lead, Distribution modeling & metric design |
-| Yan Zheng | Coordination & report & integration |
-| Zhao Wenbo | Benchmark framework & MMR variants |
+| F* Y*** | Scenario design & tuning & visualization |
+| X* H*****(Leader) | Team Lead, Distribution modeling & metric design |
+| Y** Z**** | Coordination & report & integration |
+| Z*** W**** | Benchmark framework & MMR variants |
 
 ---
 
